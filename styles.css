@@ -1,0 +1,112 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    
+    margin: 0 auto;
+    background-color: rgb(220, 20, 60);
+
+}
+h1{
+      font-family: "", cursive;
+      color: yellow;
+    text-decoration: underline;
+}
+h2 {
+    color: darkblue;
+    text-decoration: underline;
+    font-family: "Jim Nightshade", cursive;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.menu{
+    background-color: black;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    position: fixed;
+    top: 0;
+    justify-content: center;
+    border-radius: 30px;
+}
+.menu div{
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+.menu div a{
+    color: white;
+    text-decoration: none;
+}
+
+main{
+    margin: 6rem auto;
+    width: 1200
+    px;
+}
+
+section {
+    background-color: #110d021c;
+    padding: 20px;
+    border: 1px solid #eb9708ea;
+    margin-bottom: 24px;
+    border-radius: 30px;
+}
+.menu div a:hover{
+    background-color:brown 
+}
+@media (max-width: 600px) {
+    .biography-intro {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .biography-portrait {
+        max-width: 100%;
+    }
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: black;
+    padding: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
